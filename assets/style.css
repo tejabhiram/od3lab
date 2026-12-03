@@ -223,7 +223,7 @@ section.tight{padding:56px 0}
 .linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--iris);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .atlas-msg{margin-top:12px;background:#fff4f2;border:1px solid #f3d4cd;color:#7a2a1a;padding:10px 14px;border-radius:10px;max-width:680px}
 .atlas-card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:22px;margin-top:24px}
-.violin{width:100%;min-width:600px;max-width:860px;display:block;margin:0 auto;font-family:Inter,Arial,sans-serif}
+.violin{width:100%;min-width:700px;max-width:960px;display:block;margin:0 auto;font-family:Inter,Arial,sans-serif}
 .violin .vgrp{cursor:pointer;outline:none}
 .violin .vgrp:hover .xlab,.violin .vgrp:focus .xlab{fill:var(--iris);font-weight:700}
 .heatmap{display:block;font-family:Inter,Arial,sans-serif;min-width:560px;max-width:100%}

@@ -92,7 +92,7 @@
     order.forEach(function(p){ groups[p]=infValues(rec,p); all=all.concat(groups[p]); });
     var sig=order.filter(function(p){ return rec.p[p][5]!=null && rec.p[p][5]<0.05; }), colour={};
     sig.forEach(function(p,i){ colour[p]=PALETTE[i%PALETTE.length]; });
-    var W=760, H=520, m={l:64,r:16,t:74,b:118}, pw=W-m.l-m.r, ph=H-m.t-m.b;
+    var m={l:64,r:16,t:74,b:118}, W=Math.max(760,m.l+m.r+68*order.length), H=520, pw=W-m.l-m.r, ph=H-m.t-m.b;
     svg.setAttribute("viewBox","0 0 "+W+" "+H);
     var lo=Math.min(0,Math.min.apply(null,all)), hi=Math.max(0,Math.max.apply(null,all)), pad=(hi-lo)*0.05||1; lo-=pad; hi+=pad;
     var X=function(i){ return m.l+pw*(i+0.5)/order.length; }, Y=function(v){ return m.t+ph*(hi-v)/(hi-lo); };
