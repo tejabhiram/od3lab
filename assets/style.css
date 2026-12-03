@@ -242,3 +242,6 @@ section.tight{padding:56px 0}
 .atlas-compare{margin-top:56px;padding-top:8px;border-top:1px solid var(--line)}
 .toolcard{display:block;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
 .toolcard:hover{border-color:var(--iris);transform:translateY(-2px);color:inherit}
+.calc-msg{margin-top:14px;padding:11px 14px;border-radius:9px;background:#f3f4f6;color:#374151;font-size:.9rem;line-height:1.5}
+.calc-msg.warn{background:#fdf2e9;color:#8a4b14;border:1px solid #f0d5b8}
+.calc-msg b{color:inherit}
