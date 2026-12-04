@@ -245,3 +245,25 @@ section.tight{padding:56px 0}
 .calc-msg{margin-top:14px;padding:11px 14px;border-radius:9px;background:#f3f4f6;color:#374151;font-size:.9rem;line-height:1.5}
 .calc-msg.warn{background:#fdf2e9;color:#8a4b14;border:1px solid #f0d5b8}
 .calc-msg b{color:inherit}
+.qtabs{display:flex;gap:8px;margin-top:20px;border-bottom:1px solid #e3e1db}
+.qtab{appearance:none;background:none;border:0;border-bottom:2px solid transparent;padding:9px 14px;font:inherit;font-size:.93rem;color:var(--ink-2);cursor:pointer}
+.qtab.on{color:var(--ink);border-bottom-color:var(--ink);font-weight:600}
+.dropzone{border:2px dashed #d9d6cf;border-radius:12px;padding:30px 20px;text-align:center;cursor:pointer;display:flex;flex-direction:column;gap:7px;transition:border-color .15s,background .15s}
+.dropzone:hover,.dropzone:focus,.dropzone.over{border-color:#9ab0c4;background:#f7fafc;outline:none}
+.dropzone b{font-size:1rem}
+.dropzone .muted{font-size:.85rem;max-width:62ch;margin:0 auto}
+.qgrid{display:flex;flex-wrap:wrap;gap:16px;margin:18px 0 6px}
+.qgrid label{display:flex;flex-direction:column;gap:5px;font-size:.85rem;color:var(--ink-2)}
+.qgrid select{padding:8px 10px;border:1px solid #e3e1db;border-radius:8px;font:inherit;font-size:.9rem;background:#fff;min-width:190px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border:1px solid #e3e1db;border-radius:999px;font-size:.85rem;cursor:pointer;background:#fff}
+.chip input{margin:0}
+.mx-h{margin:26px 0 3px;font-size:1.02rem}
+.mx-hint{margin:0 0 10px;font-size:.85rem;color:var(--ink-2)}
+table.mx{min-width:560px;font-size:.86rem;border-collapse:collapse}
+table.mx th,table.mx td{padding:6px 9px;text-align:right;white-space:nowrap;border-bottom:1px solid #efeee9}
+table.mx thead th{text-align:center;font-weight:600;background:#faf9f6}
+table.mx th.stick{text-align:left;font-weight:600}
+table.mx thead th.cal{background:#eef4f9}
+table.mx td.muted-cell{color:#8c8880}
+table.mx .tag{font-size:.68rem;font-weight:500;color:#5b7a95;background:#eef4f9;padding:1px 6px;border-radius:999px;margin-left:4px}
