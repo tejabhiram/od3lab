@@ -103,7 +103,7 @@ OD3.featured = [
 /* date: YYYY-MM for sorting, label shown on page */
 OD3.news = [
  {d:"2026-12",l:"December 2026",h:"Ten years at UIC",p:"Teja was recognised for ten years of service at the University of Illinois Chicago. The Department of Ophthalmology and Visual Sciences presented the certificate at its annual holiday party.",img:"img/uic-10-years-2026.jpg",alt:"Teja holding his ten year service certificate from the Department of Ophthalmology and Visual Sciences"},
- {d:"2026-12",l:"December 2026",h:"Farewell to Maria",p:"Maria Taher Plumber finished in the lab today. She joined in July 2025 and leaves having built the Host Gene Expression Atlas, now free for anyone to use, and led the host transcriptome work on classifying pathogens. We sent her off with a lunch she cooked herself, pasta from Maria and kati rolls from Ankita. Thank you for everything, and good luck.",img:"img/maria-farewell-2026.jpg",alt:"OD3 Lab members around the conference table at Maria's farewell lunch"},
+ {d:"2026-12",l:"December 2026",h:"Farewell to Maria",p:"Maria Taher Plumber finished in the lab today. She joined in July 2025 and leaves having built the Host Gene Expression Atlas, now free for anyone to use, and led the host transcriptome work on classifying pathogens. She graduated this month, and we sent her off with a lunch she cooked herself, pasta from Maria and kati rolls from Ankita. Thank you for everything, and good luck.",imgs:[{src:"img/maria-graduation-2026.jpg",alt:"Maria in cap and gown with her diploma, with Teja, at winter commencement"},{src:"img/maria-farewell-2026.jpg",alt:"OD3 Lab members around the conference table at Maria's farewell lunch"}]},
  {d:"2026-11",l:"November 2026",h:"Labsgiving",p:"The lab held its first Labsgiving. Everyone cooked a dish and brought it in to share, and we ate together around the conference table.",img:"img/labsgiving2026.jpg",alt:"OD3 Lab members around a table of shared home-cooked dishes at Labsgiving"},
  {d:"2026-06",l:"June 2026",h:"Congratulations, Ratnesh",p:"Ratnesh Kumar completed his MS in Computer Science and has joined Google. He co-developed our host-transcriptome pathogen classification pipeline."},
  {d:"2026-05",l:"2026",h:"Six OD3 Lab abstracts at ARVO 2026",p:"Lab members presented work on O-GPT corneal microneedles, DECON corticosteroid delivery, dual-drug PLGA films, polymer-free dexamethasone microparticles, monocyte priming in HSV-1 keratitis and AI-driven host target discovery."},
@@ -134,6 +134,9 @@ OD3.mark = function(s){
 };
 OD3.fmtAuthors = OD3.mark;
 OD3.newsItem = function(n){
-  var fig = n.img ? '<figure class="news-fig"><img src="'+n.img+'" alt="'+(n.alt||n.h)+'" loading="lazy"></figure>' : '';
+  var pics = n.imgs || (n.img ? [{src:n.img,alt:n.alt}] : []);
+  var fig = pics.length ? '<div class="news-figs'+(pics.length>1?' multi':'')+'">'+pics.map(function(p){
+    return '<figure class="news-fig"><img src="'+p.src+'" alt="'+(p.alt||n.h)+'" loading="lazy"></figure>';
+  }).join('')+'</div>' : '';
   return '<li class="news-item"><time datetime="'+n.d+'">'+n.l+'</time><div><h3>'+n.h+'</h3><p>'+n.p+'</p>'+fig+'</div></li>';
 };
